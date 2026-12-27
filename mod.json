@@ -1,0 +1,9 @@
+{
+  "geode": "6.2.0",
+  "gd": { "android": "2.2091" },
+  "id": "lokal.render-studio",
+  "name": "Render Studio",
+  "version": "v0.2.0",
+  "developer": "Lokal",
+  "description": "Render showcase offline dengan hardware encoder Android."
+}
